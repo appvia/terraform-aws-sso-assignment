@@ -17,5 +17,5 @@ permissions:
 
 jobs:
   validate-workflows:
-    uses: appvia/appvia-cicd-workflows/.github/workflows/github-workflow-validation.yml@be14050344caa4d28d539a84ce4e70980654ddcd # main
+    uses: appvia/appvia-cicd-workflows/.github/workflows/github-workflow-validation.yml@513827cf6d6be6b1cf8c979b385d969aa8e39be1 # main
     name: Validate GitHub Workflows
